@@ -29,6 +29,8 @@ import pandas as pd
 df = pd.read_parquet('https://github.com/Wenzhi-Ding/Std_Security_Code/blob/main/isin/a4_orgid.pq?raw=true')
 ```
 
+**One identifier can map to multiple values** (multiple sources, and corporate events that reassign the value while the ISIN stays). See [USAGE.md](USAGE.md) for how to handle this.
+
 ## Table of Contents (ISIN-centered)
 
 - `a4_orgid`: Thomson Reuters/Refinitiv (LSEG) ESG (formerly ASSET4) OrgID.
